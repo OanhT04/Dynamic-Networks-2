@@ -278,7 +278,8 @@ def main():
     else:
         parser.error("Either --input or --create_random_graph must be provided")
     
-    
+
+#just testing partition
     
 if __name__ == "__main__":
     G = nx.Graph()
@@ -296,3 +297,4 @@ if __name__ == "__main__":
     print("\nFinal Components:")
     for i, comp in enumerate(components):
         print(f"Component {i+1}: {sorted(comp)}")
+
